@@ -56,7 +56,7 @@ namespace CRUDMahasiswaADO
             dataGridView1.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
 
             dataGridView1.CellClick += dataGridView1_CellContentClick;
-        }
+        } //
 
         private void txtNIM_TextChanged(object sender, EventArgs e)
         {
