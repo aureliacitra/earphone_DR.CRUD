@@ -10,7 +10,7 @@ using System.Security.Claims;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Net.WebRequestMethods;
+using static System.Net.WebRequestMethods; //
 
 namespace CRUDMahasiswaADO
 {
@@ -35,7 +35,7 @@ namespace CRUDMahasiswaADO
             {
                 MessageBox.Show("Koneksi gagal!" + ex.Message);
             }
-        }
+        } //
 
         public Form1()
         {
